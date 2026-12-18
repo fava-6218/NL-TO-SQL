@@ -1,0 +1,17 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# API keys and secrets
+.env
+
+# Generated database
+data/*.db
+data/uploads/
+
+# Testing cache
+.pytest_cache/
